@@ -3,7 +3,7 @@ name: 부여 소식 갱신
 
 on:
   schedule:
-    - cron: "0 21 * * *"   # 매일 06:00 KST (UTC 21:00)
+    - cron: "17 20 * * *"  # 매일 05:17 KST (UTC 20:17). 붐비는 정각을 피한다
   workflow_dispatch: {}     # Actions 탭에서 손으로도 실행
 
 permissions:
