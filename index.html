@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>부여군 KPI 대시보드</title>
+  <meta name="theme-color" content="#0B3D2E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="부여 KPI">
+  <meta name="claude:search" content="충청남도 부여군의 6개 분야 35개 핵심성과지표(KPI)를 보여 주는 성과관리 대시보드입니다. 왼쪽 사이드바 메뉴로 종합 현황, 분야별 화면, 지표 정의서를 오가며 달성률과 2021~2025년 추이를 봅니다. 진녹색·적색·금색의 단청 색과 계기판, 선·막대·원 그래프, 히트맵으로 구성되어 있으며 지표 30개의 실적은 공개 통계로 확인한 실제 값, 새로 더한 부여 특화 지표 5개와 목표치는 예시 값입니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Oswald:wght@400;500;600&family=Song+Myung&display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=e7f00f7af1">
+  <link rel="stylesheet" href="css/news.css?v=8304543624">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side" id="side">
+      <a class="brand" href="#overview">
+        <span class="brand-mark"><img src="img/buyeo-logo.png" alt="부여군 로고" width="337" height="252"></span>
+        <span class="brand-text"><strong>부여 KPI</strong><span>분야별 성과관리 대시보드</span></span>
+      </a>
+      <div class="band" aria-hidden="true"></div>
+      <nav id="nav" class="nav" aria-label="대시보드 메뉴"></nav>
+      <div class="side-foot">
+        <span class="badge" id="side-badge">목표치는 예시</span>
+        <p id="side-note">지표 실적은 공개 통계로 확인한 실제 값이고, 목표치는 예시 값입니다. 지표 정의서에서 출처를 확인하세요.</p>
+        <p class="small">기준 2025년, 추이 2021~2025년</p>
+      </div>
+    </aside>
+    <div class="nav-scrim" id="nav-scrim"></div>
+    <div class="main-col">
+      <header class="topbar">
+        <button id="nav-toggle" class="icon-btn" type="button" aria-label="메뉴 열기" aria-controls="side">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="crumb"><span>부여군 성과관리</span><h2 id="page-title">종합 현황</h2></div>
+        <div class="top-actions">
+          <span class="chip">기준 2025년</span>
+          <span class="chip warn" id="data-chip">목표치는 예시</span>
+          <button type="button" class="news-toggle" id="news-toggle" aria-controls="news" aria-expanded="false">부여 소식 <b>·</b></button>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+    <aside class="news" id="news" aria-labelledby="news-title"></aside>
+    <div class="news-scrim" id="news-scrim"></div>
+  </div>
+  <dialog id="poi-dialog" class="poi-dialog" aria-labelledby="pd-title"><div id="poi-dialog-body"></div></dialog>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/data.js?v=13cff8a10e"></script>
+  <script src="js/geo.js?v=4c3e327002"></script>
+  <script src="js/onto.js?v=eb2b12234f"></script>
+  <script src="js/ask.js?v=df73a3397e"></script>
+  <script src="js/metrics.js?v=69ae435773"></script>
+  <script src="js/charts.js?v=1c9b3cef63"></script>
+  <script src="js/maps.js?v=c6efb16d0c"></script>
+  <script src="js/views.js?v=46f8378038"></script>
+  <script src="js/news.js?v=de68a1723a"></script>
+  <script src="js/newsfeed.js?v=787a9bab27"></script>
+  <script src="js/app.js?v=5088aeb8c7"></script>
+  <script src="js/pwa.js?v=eea7ad20ee"></script>
+</body>
+</html>
