@@ -1,104 +1,136 @@
 // 자동 생성 파일: scripts/fetch_news.py 로 다시 만든다. 직접 고치지 않는다.
 window.BK_NEWS = {
- "updated": "2026-12-31T10:00+09:00",
+ "updated": "2027-01-01T10:22+09:00",
  "sources": [
   "Bing 뉴스",
   "Google 뉴스"
  ],
  "items": [
   {
-   "title": "부여군 민선 9기 이용우군수 출범 첫해, 군정을 빛낸 10대 성과 선정",
-   "summary": "충남 부여군이 민선 9기 출범 반년 만에 국립호국원 유치와 고속도로 국가계획 반영 등 굵직한 성과를 잇달아 거뒀다. 군은 올 하반기 주요 시책 가운데 '군정을 빛낸 10대 성과'를 선정해 발표했다.",
-   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458701",
-   "press": "충청일보",
-   "date": "2026-12-28T14:44+09:00",
-   "domain": "env",
-   "domainName": "환경·안전",
-   "count": 35,
+   "title": "부여군, 백제대종의 힘찬 울림으로 2027년 새해 열어",
+   "summary": "부여군(군수 이용우)은 12월 31일 군청 앞마당 백제대종 일원에서 군민과 공직자 등 500여 명이 함께한 가운데 ‘2026년 제야의 백제대종 타종행사’를 개최하고 희망찬 2027년 새해를 맞이했다.",
+   "url": "https://www.ccmessage.kr/news/articleView.html?idxno=129369",
+   "press": "ccmessage",
+   "date": "2026-12-31T18:53+09:00",
+   "domain": "tour",
+   "domainName": "관광·역사문화",
+   "count": 36,
    "related": [
     {
-     "press": "글로컬타임스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkRkIxYi04QmRXZ0dhaEN2NmRBZHV5NG5QaURnWktLSlZvaHdTVF9idjlKcmttTWxNem9GM094T25WS2xXVlF2S3hST25HeXhKQTRscmhYaHNOdkQtemVMVXVFM2JSODFB0gFsQVVfeXFMTVplR01nNnFLYWhuY1lPd205Y1AyR3JlZWhaOEFLREZ4bXhpQTFPclpZUTBXYnlZdVNYYTl5cHJ4eWhTMXVOS0hTV0lTYk5md3V2YUtORndrbjRwWEtETXNhS2NxaUJSOVFaZmli?oc=5"
+     "press": "굿모닝충청",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wR0JTdlM3S2Jta0EybHlCRnV3Z2RMY0ZrSjV3MzVITmxfNGxSTlhPWDd2OVRxSVB2Y2IzQ1pSQUFyeTBxTmp3N3hsTjFSWDg0WkVLS043R1B2R185UGlVcFF0M1ctdGhod0FpWjdmdFRZUQ?oc=5"
     },
+    {
+     "press": "시사코리아",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GSVpQSW9DLWdVT0ViR3JMV3ZNTzk0bVdOamxzUko2QTRPME5hbjh0WGJzdXAzU2g0bjA5LXQ4SGtDRFkxQnc?oc=5"
+    },
+    {
+     "press": "충청메시지",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WcFdSZTI2bmVWWEl0V2ZlR3RacDY1QVBTUXl5WEFKNENjcEp5QmJnZ054dV9tV0xEMFlseE5HWkZsT3puOFdhYjdJbzUtWDYzbWVSckFJSW5GLTFIRDFDNm4xUWdaeHJZekp3?oc=5"
+    },
+    {
+     "press": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oTkpRS21wdkpxVGlRMkpDMmtJUjlIZlhSX2tDQ0N0UE1CWko3MkRxQ1F2NEs0eF9Ya3dfUnpoeHI1RDl1WG1tM2F3WTJleFNsanp1ZXBGaTEwcjVLeENURQ?oc=5"
+    },
+    {
+     "press": "글로컬타임스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QckRaZGZXU2FrMnQtdmwxTk51cDlJbjFHXzcxSllfLXZmcXRzTUVHcXpHYVdoWllDbU5ybEljWHlLLThnd21RTlhNenV0N0pPOUNWYi04Qks3Ykl4UWpKMEJVOThYWW9T0gFsQVVfeXFMUGJha3M4QkdtRHRtMnUyRmNJSlVRa21EaUswcjdqVjRzZkl5RUNBVDRIT29OMXlINEZscklQOVZDcHBiUGZaVkdxbVYxeUhQbGlaQTRiTHJYMTRQNVFCdWQyZ3J3d2ZQOEVsOXJI?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "이용우 부여군수, 대한민국 고객감동·혁신경영 브랜드 대상 수상",
+   "summary": "이용우 충남 부여군수가 지역사회 동반성장과 혁신행정 성과를 인정받아 '2026 대한민국 고객감동·혁신경영 브랜드 대상'을 수상했다.",
+   "url": "https://news.tf.co.kr/read/releasecopy/2406736.htm",
+   "press": "더팩트",
+   "date": "2026-12-29T17:29+09:00",
+   "domain": "tour",
+   "domainName": "관광·역사문화",
+   "count": 17,
+   "related": [
     {
      "press": "뉴스홈(newshome)",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RWnp2WXBSekdNRnRIRFd4VFQ1LVpya194OWFGanQ4c1RPRl9uVkhDTG5SME5UM093dVh2eGJaNGlrN3lMWGRLNVkwR01LejRKNUF6QVMtWGJkQnRnZkU2TVVpWHFfT3MtTGQzemh3?oc=5"
-    },
-    {
-     "press": "국제뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yT3c3OGVNbkREVDh2SGNqU1MzZTdmZTdTdlNRYVdJcmx2TXItWEF1T1BoZWN0U0FhaVdKSmN2a21pTlVnb183bEpXVzVwVzVVTzFMYWxMa2o4RE9jTVZVeWV6Vy01d1cxcUFCYnRR?oc=5"
     },
     {
      "press": "비욘드포스트",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93Q0hDQXdyaUp6ekF3LUxBNG4tNmJxT1U4Q0RIeVZhcjYxRjZXVGxuckpUa1VmWnhHWDUxcHBwRDVTTllMUU1lVFg3U19DOWQxT1hBQkREZFN5WlVOeFUwM1diUVJYSG0xeHJKSEI5ejJqZGZJNFllWlpkaFo?oc=5"
     },
     {
-     "press": "뉴스티앤티",
-     "url": "https://www.newstnt.com/news/articleView.html?idxno=736321"
+     "press": "충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPNzFxdG9iVmxRa3NMUHUzaDczeDF1WmRLT0lEX1RXT09lUGdlWWxuNHVGQ0h0WFFCZmlzQjVWWG1ZUklZRGlSVElQOGE1MjR6dUVTU09VTjZubFBscnJmZV9LNldjaTF1R1E?oc=5"
+    },
+    {
+     "press": "대전일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jY2F4Q0lEWEhIRjVFWDl3a0pUYmU2d3hUSHozNmFDTDFxUTFWdXZKXzFpZS1FVFU5QWYtTDBHb2VpajFrZUxyZWZXNDhvTDBPNGFCWmpWRUZxXzBRWFpxU04zS0huTlJoV2ZOblNKRdIBc0FVX3lxTE1yWjhVQzZuRy1MaTdOWVU4ajc1Y2dFX0w1NExMMFV4Y3ROWmZ2S0l2aUc5aFBhOG1aenpWN0JLelMtUWlFWkFBNlc4TExnQ3pSQ01ia1d0QmJPMzd4QURfZTdvV1IxeXI3U1dyNld2aWZDS1U?oc=5"
+    },
+    {
+     "press": "굿모닝충청",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMjV0UC15UHVDLVB4WUJmNmdTQUVMYk1XSkUwOUZzZkxHR2QxNDhrcEN0dFp3dk9Vbzk3SzVJMm9GZEMxLVpNTkJSaEZ6QWFHcEtBSG1tVXppcHJFOU1ZVWlvcmpiaXVPelR6eUt4MzZoQQ?oc=5"
     }
    ]
   },
   {
    "title": "부여군, 원도심 가로활성화사업 주민공청회 개최",
-   "summary": "부여군 (군수 이용우)은 ‘활력충만 원도심 가로활성화사업’의 기본계획을 공유하고 주민과 상인의 의견을 수렴하기 위해 여성문화회관에서 주민공청회를 개최했다고 30일 (수) 밝혔다.",
-   "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=514038",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pM3U3bk1XOFVfbUVKWUc2WGJhMVVITm5wOUp4VkRHbXVEdTFtQ0dvRmY0WTNud0l2dURpVmRPMmRHM2s5RFJRNXNLV3ItUzM1UklndUdPS3FXZVliLV9RVU50dFFHeExXREM0M1AwUVI5a2ph?oc=5",
    "press": "글로벌뉴스통신GNA",
-   "date": "2026-12-30T13:12+09:00",
-   "domain": "tour",
-   "domainName": "관광·역사문화",
-   "count": 21,
+   "date": "2026-12-30T11:14+09:00",
+   "domain": "gov",
+   "domainName": "군정",
+   "count": 9,
    "related": [
-    {
-     "press": "더팩트",
-     "url": "https://news.tf.co.kr/read/releasecopy/2407343.htm"
-    },
-    {
-     "press": "hdnews",
-     "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=366988"
-    },
-    {
-     "press": "충청신문",
-     "url": "https://www.msn.com/ko-kr/news/news/%EB%B6%80%EC%97%AC%EA%B5%B0-%ED%99%9C%EB%A0%A5%EC%B6%A9%EB%A7%8C-%EC%9B%90%EB%8F%84%EC%8B%AC-%EA%B0%80%EB%A1%9C%ED%99%9C%EC%84%B1%ED%99%94%EC%82%AC%EC%97%85-%EC%A3%BC%EB%AF%BC%EA%B3%B5%EC%B2%AD%ED%9A%8C-%EA%B0%9C%EC%B5%9C/ar-AA2kANEy"
-    },
-    {
-     "press": "금강투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OdWdEdWFKT1NlbXNibTlPcjVqLUpKOHRVcjhaTjZ5bTZlYnZZQ2tSV0JIdENKMFBuM1FZeklRdDlCcF9FYlRNS3gyUDA1RHRUZGpJMW5rbmFQU3hCaW41RHRBOFVpdnZnUldR0gFuQVVfeXFMTk5yMVB3LWNQQmV1OTFnbFJpZndUQlJvSnJWRV9uQ1hJa3ZHUk4ySU9HbGFEeW5CbVZBc2ZQaG5PZm5JcnJnaDhMVkxmdU5yMEU3RXZORE1qZG4zLTZEbW42bUZ0eGdzTF92c2tvNXc?oc=5"
-    },
     {
      "press": "프라임경제",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOGtVVE44ZFczS2t2dE9HNmpQeVNBQkpMMGZPdmJZNlBuYkMtQl9VNlVtVi1nVmpRZmdDWDN4LTJnVmhzZjlNdlN1a1FLajhDX0VnUUlXMHJESk5yaEozaHpSREtvb1JXdEVTalZyYTZRQQ?oc=5"
+    },
+    {
+     "press": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96Wl9ZX19mWHpIbVp3a01vY1FINXdLdUtXdTZ1NWJfLWxGSEFlcVlFNDNkLThfMmw1QUZlcFVTR3dSQkgxTzhKdm9TXzJ1b0x6LWY4MzhXelhhQdIBWkFVX3lxTE96Wl9ZX19mWHpIbVp3a01vY1FINXdLdUtXdTZ1NWJfLWxGSEFlcVlFNDNkLThfMmw1QUZlcFVTR3dSQkgxTzhKdm9TXzJ1b0x6LWY4MzhXelhhQQ?oc=5"
+    },
+    {
+     "press": "현대경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52VlFZRnkyd0dLVWtPVjNLcG5oYzgySm93THl2N0lBcDdpejBRQ2wxV05oUW9wUGI4RnRockZRekt5Qi1hNzZCc1JUVDRuaG9PWGs5QkVTMHNwbGFEVG9FOTh5bkJ2YnE3aGFr?oc=5"
+    },
+    {
+     "press": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CZHhFdFN0T2JXRnppQmVqYnpsQnZTdFZSTUVIM05sTUpuc2ZpVTR3TFZzZElnQWFxZUc5YmlZQks1d3IzcDllMVFHTk9GRHhmR1JCazdtaEptcTJtRkFERVEzbnVsS2JsMkZKN2FxRVTSAXRBVV95cUxQLXMwR0VNVk9lUTR0dnFURjdrUkVGLXBzd3VvZFVSaVFKLW5RWjVMV2dkZFdiTm9oeU5qeDVocTlCcTVQdHRsVXJaQjloUjRBQjE4a1ZULXNQQTE0c0lkVVJHZUdLNmZ3SjJ4N1ZDUHUtWWtrbQ?oc=5"
+    },
+    {
+     "press": "웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1feHZzVGdXanpaRmxpam5HRENDbDlFS3hOYXZOend3ZkxJUERjOEZqZ3R4T1hFYl9lb2ZWZnYtNUNjQXU0Ri1CVTdsSW05NFZFbjV4S2tRLVhvQ2hfYkpZNkxsbXRWeEpyXzBHYTczWktBZw?oc=5"
     }
    ]
   },
   {
-   "title": "부여군, 지역에 필요한 정책 … '청년정책 아이디어 공모전' 개최",
-   "summary": "충남 부여군은 청년의 시각에서 지역의 청년 문제를 해결할 지속 가능한 정책을 발굴하기 위해 '부여군 청년정책 아이디어 공모전'을 개최한다고 30일 밝혔다.",
-   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2459160",
-   "press": "충청일보",
-   "date": "2026-12-30T14:23+09:00",
-   "domain": "pop",
-   "domainName": "인구·정주",
-   "count": 10,
+   "title": "부여군, 택시승차대·수소충전소 금연 구역 확대 지정",
+   "summary": "충남 부여군은 군민의 간접흡연 피해를 예방하고 쾌적한 생활환경을 조성하기 위해 관내 택시승차대 18개소와 수소충전소 1개소 등 총 19개소를 금연 구역으로 확대 지정했다고 31일 밝혔다.",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2459298",
+   "press": "대전시티저널",
+   "date": "2026-12-31T17:49+09:00",
+   "domain": "gov",
+   "domainName": "군정",
+   "count": 6,
    "related": [
     {
-     "press": "금강투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93cS1ZQWEwQV84eTBkRnh0Y3draGRTVEpfal9iWjdvUk9kN1NIOWxiS0tkVVRKdkNpRjUzU1Jsc3JiLWZlYzVmdTZ5WEtONlJfVjBNa1dTVUlWSHVjUVVaaVo1OHV3WEt0ZkNr0gFuQVVfeXFMTWdoOXhtcGJ6MXc2VjQ2SHBLYVVCSnA1VzhxLXZpZ2I2VnR1bm9wT3VndnlzREVPNnA0Yl9rb0ZYOXZVNXlqOTZYTWtZd1JHNFRDTmRGaktIZ09HRW9ySnpsSXZrV2ZBOFNpRkxydWc?oc=5"
-    },
-    {
      "press": "뉴스워커",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQmZmSGhBZnl3T0g3cFFvZ0k3Y21OZ2dlZ0VpSzVDVm5OR3JlbHRJLWE1QkU5cGJtWUlTQmpfbzFkZ1pGd2lDaXY5azdiUVlNYlJVdWd4OXNJUXZadnAwdmZiUzh4N3RtdmViblc5NGbSAXRBVV95cUxPM2c2MGxjUFppdjhaUGpvRmtKUnczT3FqdnUtVkVpYXQ0cENkWTI2blVpNVBYZUFlNGtPT1BUYlJPZkZYV09HcHQxX2U4R3ZST0dZN0pPc3U4czdSM3FBcTg0dlg1aGZfc2RLYjd3MFJsazRoMA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9adG9pcEtla3NRcklCaG5UTUVhYk1aRGFRS0dDNWJ2NkJ2ZnYtZlJWWUQ0aDVfdnM1SXdHVXZabVZhNERCcmtwUlUyRGJFdHJDOWFXcFRldU5ZRk10ZWdvMm42SzJGWjNUSXdvazlMbGfSAXRBVV95cUxQUE44XzJDRHhoNVloYkMzSHNNNnJkUVhsWGVvTVNXd1Fobm5Lb2J0S1ppWTdBX3ZteXZxVnJLZUQzUUkyZWdud2tKRWRla2stdGtISGZmVmZOemlySHVDMGx6Zzh4eDJ3TTVSYWFObUY0c3JhcQ?oc=5"
     },
     {
-     "press": "CTN",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNeEdBNjEzS19uZkRoRUVhT0t1aGNuVXVFaUpNX3JxZGFMSWdWNFplSURvSkpWalVkREhuTEcwZzdOcXAxSGNjakJlTGpscHItaDZv?oc=5"
+     "press": "금강투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JNFYzQ19VazliX2hQQTdxMlhwR0QycFdOVFdhQW9XQUlnRUtGZ21QSnVXTFR0cGJvUmlhUnBIUkVrZy0wSmdkSTJjMmxJbi1rSjR4dlpfMG9QSUN0VTZBdGpBUFA3bnpCM0pB0gFuQVVfeXFMT2lWZG9qeEpGSjNsbFpRcmFfOVpzc0hXZUt5VjBMUEszVVE1VllqU3V5alF4ZGc2LWU3SHJHZVREMHFsRjBzTElSTktaMnAyM3g5NWhnSndkMmZkeXNWVDQ5S1Y2NWNJaHI1akN5NVE?oc=5"
     },
     {
-     "press": "아시아뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16U01KMHAyRm5yMkRvUlNyTXNnZF91d0VBYkMxNzJKTkp2ZmpxZE9hNGVBb0MxQUVjdWJHQjZFTW9Jdk1yck9EMG5PTERMS2h6V1pVeWozbkI5Z2xpU2ZBYjZYVks1RmNyRGh5ZncteUltR2E4?oc=5"
+     "press": "뉴데일리 충청세종",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wZm14ZHZZUXNFdXRZRUw0Tm1nRFpkQ1FpckhHQTBRQTF5M3gxZ2F3ekgxY1RiWW9YRHBPdmxidkM0bVRQdkNIbl9BQ1Y0aWcxRXFXcjBYZVZ1QXBYNWxNaWlvYXgzVnB3NG9CM3cxRzF0UlBrd2xzTkR30gF_QVVfeXFMTTd3b2prdFBqMDRIR3VXWlptVEpVY2RPS1p0dUFrVDRMX0FEQldUXzI4VE9KeVpueVp4VFlTcklkeGV3YjllaW9nLWphUUFiQ0hFMFJoaTFuR3N0T0k0TXFnY3I1bnhwYkY4TjlIbkhMbFhaZU4zcEJBVlc5Vk5OUQ?oc=5"
     },
     {
-     "press": "신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wX1ZYbHhkUEotQzdnMmpkaDRXZlpVcTJvZ2Q5aG12RERJY3piMXJTNHBfMWhxdGhsbEo4R2RUZEplLXhvZUxSNHVTZGFNQ2VGM2phM2ZuZzlIWVJpUlNOdzVMdGxxakxubExXWGFDMHg?oc=5"
+     "press": "백제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10WUtqNDktTFk3ZWhkUGF3R0hJVkFVdUZQYW5vanBwT0VHMmRkdlpzSnUzQlJ1a2J3b3N5RWh1T3VCRTZSOGJCVjk4WjRmN0NSajQ4MXd2bWN6Q09POXE0U2xzZzhqakFNZUF3bg?oc=5"
+    },
+    {
+     "press": "충남일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nY3cwZXc5bGJpWWhUNlRDdlNBX1pESnBzTmROb28xWl9MbExETFgxYk03YmRMaUg1dTFuRkt3cFRmeklzeGgzejlVajFpeWcza1dac0xpQUlENmxwX29xRG94Uk1LSEJRSkwyXy1OYVRlaHc?oc=5"
     }
    ]
   },
@@ -114,7 +146,7 @@ window.BK_NEWS = {
    "related": [
     {
      "press": "서울일보",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpTG5jZFR6a3NHMkp0ZGNGVHItSjR3OG5xRkM1czVzcnRzcjNDUnM3eVJyRTc4OTlIcDJsTGRqMmJuZ3A2bWV0MG04ekxQd0NEbkxKWkQ5TFNwZTQyLWp0UDFGTkoyUFZBdHpNUdIBb0FVX3lxTE9PaTdjd1RnT09WODB1VnlFVFZMc0NWYWxLS3ZrY3k1d25RN3JVcmcxYnVaQlVSNWppREg0ZVJtT2kwR2FIaEx5a3NaQkg5eEd5ODllSnVUUEZ1THNQaVhQUjlqRXBILUt0VDZmQkY5Zw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xXzRnNTZraEpQckZKMkFGYmx4RVZqbGFCN2w3TDNhd1F3d2hrTW5BRGNEZjdZQkVNbWJjeXdfSlRWR1h1NTFWeWR6ZkVZZVdGcGdFZjlvNE5aa2JUTVhxRVFpWEoxNjlSYXU40gFvQVVfeXFMT09pN2N3VGdPT1Y4MHVWeUVUVkxzQ1ZhbEtLdmtjeTV3blE3clVyZzFidVpCVVI1amlESDRlUm1PaTBHYUhoTHlrc1pCSDl4R3k4OWVKdVRQRnVMc1BpWFBSOWpFcEgtS3RUNmZCRjln?oc=5"
     },
     {
      "press": "충청매일",
@@ -135,110 +167,34 @@ window.BK_NEWS = {
    ]
   },
   {
-   "title": "부여군, 백제대종 타종행사 개최…33번 울림으로 새해 맞이",
-   "summary": "오후 11시 40분부터는 백제대종과 타종인사를 소개하는 등 본격적인 타종행사가 진행되며, 군민들이 함께 새해 카운트다운을 외친 뒤 내년 1월 1일 0시 백제대종을 33차례 울려 새해의 시작을 알린다.",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099688",
-   "press": "신아일보",
-   "date": "2026-12-28T10:11+09:00",
-   "domain": "tour",
-   "domainName": "관광·역사문화",
-   "count": 9,
-   "related": [
-    {
-     "press": "중부매일",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sSG5yV2R6bXFxNVhIYkI1NUtGVVhTdUt6NzFhZjF2NmtpRTRZemc5M0hUcGNXX2JtNHBuaXdWSXRlMHFSSE52dEdfSzVCSG53QWJkRFpZQWcyWWRkNGxId0ZFekVILTNpdFHSAW5BVV95cUxPSndraUdweHhPeW1hQnVYcFVjeHZTSzlNWmlJRWNoR3ROMFloTzR3UFRYbHRzTVBmV3dHSFhHUW5NcVlyNlRJekFOcGZ6NFE3LWdpakRrc0dHWkhicEpCdjdsRUp5RzdyWVZCRXp3dw?oc=5"
-    },
-    {
-     "press": "한국사회복지저널",
-     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3081225"
-    },
-    {
-     "press": "뉴스워커",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vT3lZNXk5cnR3NGJBLTdtNHdhSFlBN2hkR1Nub09iUHFNZE1IbWcyQlhxc1VvQ3B1RzJ5RVVOZHNuY0x3RGdGTG9wSERLWmdSNmZ1a0hQNnpGOTgyVGJFRUlYMm5XTTFsUGZ4V2x3RTbSAXRBVV95cUxQaWIxd2cxazBsa3dpS2VUVllZaGFtYlBfVEd1Q2NDckN2eTJKTmxUOW45RG0zcjhQNXRGX1RTQTc2UDQ3Yi11Q0FYWDhtTjM4amJwTWtacTdGaGJlVjd0U1RkczBwTF9nY1VZbmlUTzFrX1pDbA?oc=5"
-    },
-    {
-     "press": "세종충청뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpUVdaSVlPMnVXMDhpQmUwcjcxc1NuRW1tT0oxNlB2YTY5ZzVRN3ltV1NITDJRLS1ja1ZuSC1pWVFsRWpaZFcxbHN3UEs4anZOVVZfbGJMX2kzNHR4TjZMVjBpQlV5dkJVUkVF0gFvQVVfeXFMUFBVeVdfTkNKb0FqSEgzRk5GQkJHc2x6ajhjSU1QZUVGNVRpc180VTdOdkswMG5UNFhaQlAtdVRaek96aGxrakRwUnRGYjAyMFk4cG8wY1lJNzZSUWU3bjBmV180MVBLNHJZZnoyTERJ?oc=5"
-    },
-    {
-     "press": "뉴스홈(newshome)",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00THVTY0FSVnpLclhLdlg5ajlSN0pMTlE5OGtlRnk4Yzk5QUpKVU5RT05RNkxJeWFOUXp0QzZ4ZUp6MEVyWXpmS0p3M0NkYzV2NFR6OWE4RnhXU19PQ05kZmlWUDhINXNwalVFZDRR?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "부여군, 택시승차대·수소충전소 금연 구역 확대 지정",
-   "summary": "택시승차대는 금연 구역 표지판으로부터 10m까지, 수소충전소는 금연 구역 표지판에 표시된 경계선 안까지 금연 구역이며, 2027년 3월 24일까지 홍보 및 계도기간을 거쳐 2027년 3월 25일부터 금연 구역 내 흡…",
-   "url": "https://www.kotn.co.kr/news/articleView.html?idxno=123787",
-   "press": "kotn",
-   "date": "2026-12-30T20:33+09:00",
+   "title": "부여군, 건축행정·그린리모델링 충남도지사 표창 수상",
+   "summary": "아울러 건축행정 안내책자를 비롯한 다양한 건축 관련 정보를 폭넓게 제공해 군민의 행정 접근성과 편의성을 높이고 신뢰받는 건축행정 서비스를 구현하는 데 크게 기여했다.",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522777",
+   "press": "뉴스워커",
+   "date": "2026-12-31T14:26+09:00",
    "domain": "gov",
    "domainName": "군정",
    "count": 3,
    "related": [
     {
-     "press": "충청메시지",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jVFQ3QUgya05lMTU3VGQ1MWpnY2d4M2RNalFaTl9pMm9oXzRaeHkzLTVPWkxpYkg4eksxcXgwOUpiV24tdDhoU0FQcWU3ZmQzX3dhUXhpdVlCUTluMjNsWFhPdlViYXc5aXJJ?oc=5"
+     "press": "글로컬타임스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lMkNCOFJ2ODAzUXRPelB0UVFXQkxxRXhYazZEcTRGbm1DQ1hHcU9obm9jTmxncGRRRUtld29YQTNNQTNyaERkOXRJU29GQTJtVHpfczd0MlpMYnJqeDBPSmFmMHpFYU1J0gFsQVVfeXFMTXNES2pTd3dMNllVVlVwbzhtdUxMTS1fWFBpUnJTUVo5aS1FUWM5dTFlVVRjaWJUZzRkLTZhcGtlYnl5SkR5Q3R0ZmFiLTlPcWZZNnFPYUkyYUpQbDV2WUJHNl9adzE5N0hZV2Ut?oc=5"
     },
     {
-     "press": "뉴데일리 충청세종",
-     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/31/2026123150026.html"
-    }
-   ]
-  },
-  {
-   "title": "부여군, 전국체전 12연패 주역 카누 직장운동경기부 신규 선수 입단식 개최",
-   "summary": "부여군은 12월 30일 오후 2시 군청 서동브리핑실에서 군 직장운동경기부(카누) 신규 선수 입단식을 개최했다고 밝혔다.",
-   "url": "https://www.gninews.co.kr/news/article.html?no=909913",
-   "press": "중부시사신문",
-   "date": "2026-12-30T20:10+09:00",
-   "domain": "care",
-   "domainName": "복지·보건",
-   "count": 3,
-   "related": [
-    {
-     "press": "충청메시지",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9seHJJcl9RdWpXTFJtQkZraGNSWi1uNTQ4VXpTYWVzYTBtaE5nSkpuZC1wNTFIRXJVbU9nMVBOY1UwYW1Jbkp4c1d6amJiSFZKTXYwVFhJcG5tQ1FZa2J1RlJ2RUp2V3VVMFc4?oc=5"
-    },
-    {
-     "press": "시민행정신문",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55dDFUaUIyTHVTa1hXekVfdzNjZVA4SWg2N2prek5Wd0FtWllISDdJUy1mY2h0WE9KT0JTYmlualhkMFB2YVZxeHVKekhaYndfT25HQmd0YjdZeG1qN3NiYVMzNHN4WDNBNjR5b3h3?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "부여 백제중학교, 생생한 진로직업체험으로 학생들의 미래 설계 돕는다",
-   "summary": "백제중학교(교장 배철식) 학생들이 평소 접하기 어려운 이색 직업인들을 직접 만나며 자신의 미래를 구체적으로 그려보는 뜻깊은 시간을 가졌다.",
-   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%B6%80%EC%97%AC-%EB%B0%B1%EC%A0%9C%EC%A4%91%ED%95%99%EA%B5%90-%EC%83%9D%EC%83%9D%ED%95%9C-%EC%A7%84%EB%A1%9C%EC%A7%81%EC%97%85%EC%B2%B4%ED%97%98%EC%9C%BC%EB%A1%9C-%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98-%EB%AF%B8%EB%9E%98-%EC%84%A4%EA%B3%84-%EB%8F%95%EB%8A%94%EB%8B%A4/ar-AA2kzZb6",
-   "press": "대전일보",
-   "date": "2026-12-30T03:18+09:00",
-   "domain": "tour",
-   "domainName": "관광·역사문화",
-   "count": 4,
-   "related": [
-    {
-     "press": "충남일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BQXpzU0JQRWtrN25Ldno2SzZNNnc4X0JrU3h4N2NJZEtpYlE5Mk96NkRTZUFxLVktM0hmRS15Y1lCN2hFU0hBb1RvT0o5TExVYmhPdU9xMUIxUE1VTllJckFNVlJQVzRrT2gyTzJ2MmNVRUE?oc=5"
-    },
-    {
-     "press": "금강일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tcHlIclpVUU80VkR6OTRJM0JwcGkxamNPdm9YamhKZUJ0R01wd2NBeExhM0tMWURkVjdZN08wTklBQW5CNTc0SEF1VUY3US10T2tYalBFYzhvVXFyZFRVbUVZcFI5U1NydHc?oc=5"
-    },
-    {
-     "press": "중부매일",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HOWpScTQ1Q1BxSlMxRGlnNlFJZFVsVTJHZGpjYXdnbGd2eFYwUHdVWGZRWW5qcVZEX0ZZRXQwb0RCU2tDWm0wWGpTdmctWGUtTU5PVl9VOXctMFNjeVFGTVVMbkM4Q2dzWWfSAW5BVV95cUxNWjB4QWE2TGtjd2lONnlabFptLVB6Rl8tT25xV1BHQmhISXlYZF8tWUltOHMzbkJvOWtfRWwxVjBLQTVnaFpTTWRETnhYSVhKUXB1WFA5NXl3RFRLVGpHT2tfNXRGUEV2bEMzRU94Zw?oc=5"
+     "press": "뉴스21 통신",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aR2V2MzhqRmo5Mk9qT2pGVHJacThvZ1kwaXJkby1RZmdDVjFOVktnMkowSnh4bHhyRHFkLU5IYldFNUNZVGJrc3hiNGtoSjJPM3dROFJB?oc=5"
     }
    ]
   },
   {
    "title": "농협부여군지부·구룡농협, 고령 농업인 주거환경 개선",
-   "summary": "NH농협 부여군지부(지부장 유재철)와 구룡농협(조합장 권태식)은 최근 부여군 구룡면에 거주하는 고령 농업인 가정을 방문해 오래된 벽지와 장판을 교체하는 봉사활동을 펼쳤다고 29일 밝혔다.",
-   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323814",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUzdMZ3I2S28xdEVvMFVjQmM5OTZZMWVmWUVoZDRjNjFwSnRVQUwzMVZORzBzTFZxdjJnMEo4Z3BHSTdBcS1HWkZJQ25GYlBVNF9xMnpEZGwyTV9tWTgyUFpXRm1QTkxaTGllZ2hyRkg?oc=5",
    "press": "신아일보",
    "date": "2026-12-28T14:59+09:00",
    "domain": "agri",
    "domainName": "농업·농촌",
-   "count": 5,
+   "count": 6,
    "related": [
     {
      "press": "농민신문",
@@ -253,36 +209,76 @@ window.BK_NEWS = {
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZR2lwb3dRXzBXQXJQZl9yaXI0c0YzVC1jV1EzbWFBeUZpX3FMR3V3UjM4TjRnbVlrQmo1ZXhCQ2xkWHFicnNjcnRYbUF1V0RmNncwOHo3bjFPRTBWSzRyX3NWOXJ0SmM5cDY5bERDN1I?oc=5"
     },
     {
+     "press": "농수축산신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTmNzV05qbW9LRHpGcHowLVo3anhuaGs3VWh4UTVWNnFIZnZQSDdiUnVqQkx3eVlqbzU0TkVHMlR0bTkwS3V1bXFranA0S0ZvNFNRSldnZHNVdWx6TXp3c3dUQkZxZkh6Um50eQ?oc=5"
+    },
+    {
      "press": "충남일보",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0ajhMZVItLURNUW5pWnU3TThPeTVqTlBGZzFCNVJSdUVma2EzeDRUMVhaMGJFZkRWWHBQSUc3Z3FBZHFjZmNpZVhvUF9YN1BVM1d1MkFLakZPRDNER2RNSTllelpwVzlHaDNyRWZ3V0VJWXc?oc=5"
     }
    ]
   },
   {
-   "title": "지에스아이, 부여군에 이웃돕기 성금 1,000만원 기탁",
-   "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다. ▲ ㈜지에스아이, 부여군에 이웃돕기 성금 1,000만원 기탁 (부여군 제공) [메가충청뉴스] 부여군은 ㈜지에스아이에서 부여군청을 방문해 지역 내 어려운 이웃을 돕기 위한…",
-   "url": "https://www.megaccnews.com/news/articleView.html?idxno=27783",
-   "press": "뉴스파이어",
-   "date": "2026-12-28T08:52+09:00",
-   "domain": "gov",
-   "domainName": "군정",
-   "count": 5,
+   "title": "부여군 ‘석탑로 지역화폐 결제액 88.2% 증가’…백제문화제 3년 만에 원도심 복귀",
+   "summary": "백제문화제가 3년 만에 충남 부여 원도심으로 돌아오면서 축제 기간 석탑로 상점에서 손님들이 지역화폐로 쓴 돈이 직전 2년 평균보다 88.2% 늘었다.",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%B6%80%EC%97%AC%EA%B5%B0-%EC%84%9D%ED%83%91%EB%A1%9C-%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90-%EA%B2%B0%EC%A0%9C%EC%95%A1-88-2-%EC%A6%9D%EA%B0%80-%EB%B0%B1%EC%A0%9C%EB%AC%B8%ED%99%94%EC%A0%9C-3%EB%85%84-%EB%A7%8C%EC%97%90-%EC%9B%90%EB%8F%84%EC%8B%AC-%EB%B3%B5%EA%B7%80/ar-AA2kuPRC",
+   "press": "녹색경제신문",
+   "date": "2026-12-29T04:23+09:00",
+   "domain": "tour",
+   "domainName": "관광·역사문화",
+   "count": 4,
    "related": [
     {
-     "press": "충남문화신문",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mdkxSUEdMdjhtM3NmamtuWXhWZmh3N3NmZUNhcW5WVjg4OF9CZW9oalJQdWpmbWI1RklncjJlWUZwckFFWG5UOWdDaVk2dHFMZFVvZVR1VWkzbWExbmduR1k1aEFRUzVjNGfSAWxBVV95cUxOUk5oV2ZZOUlNeGc1TmhtZUhKUEdmSzhmYlEzN2pocV85MFdJZlNBU2xCemxWNDlSTVROaV9LdUY0SGJWTjNrci01dk5oLXl6d18wMlBER3pkRDVDS3VFNjhZU2ZTT2lwYmtwbWI?oc=5"
+     "press": "로컬투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iN0JrQjJlcXN1UWlxbzFMazE1bGFWMDlDQTVjeG1aWWNsWVRLVUhpSERPM1JKektYLXJjUEtPRVFiNURaZ3FIM2JSUzZsb0tnSHJTQlAxNTN3QnktZ3N5bXN6VndCVFIwelV4aTJqdWk?oc=5"
     },
     {
-     "press": "일간투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53SXNMa01ZUUstd0dxa1YyUHJRZVgyY0NycFdKYkhKU2FidEdveFgwTlBxUUVXNm9jQzlPZWRqeVBVMERmTk1zVjFCTnF2dFBKajJxeWtubmd0cHAycXdndEUwM0hpajN4SXFF?oc=5"
+     "press": "중부매일",
+     "url": "https://www.jbnews.com/news/articleView.html?idxno=1519130"
     },
     {
-     "press": "굿뉴스365",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qZzZqSDNFa25lMGg1Rzhuc0xmX3FpTG0zWVhQM1JSeWZ4aW9YUlI4a29panB2TmpLRmFwaGczMmJhRm5yaVhQa3pqWkhIVnNNeFVNYzNUUkJoLUNHaVEtbWNCc1RuN1JlbmVfTkpMcUU4cWlwdHU0?oc=5"
+     "press": "투데이충남",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zWU5Da3Qxd1hPWjE1QjJuNGtaTHBkZ2o5NzkyYTU1WHM1SlFDWUU4LUZuQVlEUWFBcXJaX2Zva3JZRkxVcktwRnVzdHhFNjhSRmJkRlkzblVneFItNURtM01qejdoZHZMdGc4NnhxNS1WQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "부여군, 청년정책 아이디어 공모전 개최",
+   "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다. ▲ 부여군, 청년의 목소리로 정책 만든다… ‘청년정책 아이디어 공모전’ 개최 (부여군 제공) [메가충청뉴스] 부여군은 청년의 시각에서 지역의 청년 문제를 해결할 지속 가…",
+   "url": "https://www.megaccnews.com/news/articleView.html?idxno=28483",
+   "press": "충남일보",
+   "date": "2026-12-30T11:09+09:00",
+   "domain": "pop",
+   "domainName": "인구·정주",
+   "count": 4,
+   "related": [
+    {
+     "press": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQmZmSGhBZnl3T0g3cFFvZ0k3Y21OZ2dlZ0VpSzVDVm5OR3JlbHRJLWE1QkU5cGJtWUlTQmpfbzFkZ1pGd2lDaXY5azdiUVlNYlJVdWd4OXNJUXZadnAwdmZiUzh4N3RtdmViblc5NGbSAXRBVV95cUxPM2c2MGxjUFppdjhaUGpvRmtKUnczT3FqdnUtVkVpYXQ0cENkWTI2blVpNVBYZUFlNGtPT1BUYlJPZkZYV09HcHQxX2U4R3ZST0dZN0pPc3U4czdSM3FBcTg0dlg1aGZfc2RLYjd3MFJsazRoMA?oc=5"
     },
     {
-     "press": "대전일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5X0l5VlQzVDVRS3lOMUk3Umh3SmkycEFDS0lHYS1ET0h4QU5xbFI1RDdXRTdlckhhVUxkSjVja1BUbzI5c0sxR3ZLdU1pVnZubVlEcl9jcTNYX3gtT09QcFFFMVd4UXlhSkpaUlRwQdIBc0FVX3lxTE1rQnZxNFFNS053ODNZaGR0VGd1YTFFWDI5aXZGSEQzUnBYR2tvWkgyeVNiaVFwalNvYmlkOXA5QnhYSWxKUlctUVJZUGZ4d0dTSEd3OXcwUGc0YlR1NFh0dkNselRKNkVLNUgzNUoyUFJVaDQ?oc=5"
+     "press": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wX1ZYbHhkUEotQzdnMmpkaDRXZlpVcTJvZ2Q5aG12RERJY3piMXJTNHBfMWhxdGhsbEo4R2RUZEplLXhvZUxSNHVTZGFNQ2VGM2phM2ZuZzlIWVJpUlNOdzVMdGxxakxubExXWGFDMHg?oc=5"
+    },
+    {
+     "press": "백제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYktHLV9MamlMeXlEeHRhRll5S25yNWx2RllQb0huQTNhcXp3ajNRNHVjSWI3SmdKVTVDSW00TUhvNmtFZXpYMlR5WC02TjlneWdzOFV3bGtwbW5HblprLVZGWGRwdXUxRHlxYw?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "부여군, 2026년 군민과 함께 종무식 개최",
+   "summary": "부여군(군수 이용우)은 31일 부여문화원 소강당에서 군정 발전 유공자와 공직자 등 200여 명이 참석한 가운데 2026년 종무식을 개최하고 한 해를 뜻깊게 마무리했다.",
+   "url": "https://www.ccmessage.kr/news/articleView.html?idxno=129368",
+   "press": "충청메시지",
+   "date": "2027-01-01T07:53+09:00",
+   "domain": "gov",
+   "domainName": "군정",
+   "count": 2,
+   "related": [
+    {
+     "press": "글로컬타임스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04czQ1bTdHSUlhVy05LUxyZ3hta2lsRkdpRDVvdkpqbWl0b3R1ZVNReFhpcmVxQlpUQUF3RTI3MFp3TmVoVmtNYTZndGVJZk1kX0RlWk1pcGZldkJBdmM5TlhPZURWRFo50gFsQVVfeXFMTTNfZ2NoTEJQcWZfblg4M01vdnZmaUEwTnZibmpvdl8xUHZfSTZyaEFJeDR1bnpiR0ZGYUVHZzFtbzdKT0h4eHViS3RYS3czM0pxZ0NBQ2k5M2tZNG9jTXA3eWZKRkdQblhVMUlJ?oc=5"
     }
    ]
   }
